@@ -1,34 +1,31 @@
 # Configuration Tuning & Conflict-Free Keybinds
 
-Apply these settings after launching once so each mod generates schema-valid defaults. For server configs, place finalized copies in `defaultconfigs/` inside `pike-and-sigil/` and run `packwiz refresh` so every co-op player & world inherits them.
+These settings ship in the pack's `config/` folder, so the server and every player get them through Packwiz. To change one, edit the file, run `packwiz refresh` inside `pike-and-sigil/`, and push. Restart the server to apply it.
 
 ---
 
-## 1. Recommended Config Tweaks
+## 1. Config Tweaks
 
-### Iron's Spells 'n Spellbooks (`defaultconfigs/irons_spellbooks-server.toml`)
-- Raise cooldown multipliers (`1.35x`–`1.5x`) on heavy AoE spells (*Fireball*, *Chain Lightning*, *Meteor*, *Black Hole*) to keep magic low-fantasy and preserve pike-and-shot army tactics.
-- Consider disabling flight/long-range recall spells (*Angel Wings*, etc.) so castle walls, rivers, and supply lines stay meaningful.
+### Iron's Spells 'n Spellbooks (`config/irons_spellbooks_spell_config/irons_spellbooks/<spell>.json`)
+- Cooldowns are 1.5x the mod's defaults: *Fireball* 37.5s, *Chain Lightning* 30s, *Black Hole* 180s, *Starfall* 24s.
+- *Angel Wings* and *Recall* are disabled so castle walls, rivers, and supply lines stay meaningful.
 - *(Note: `kubejs/server_scripts/low_fantasy_balance.js` already sets starting player `spell_power` to `0.8` and `mana_regen` to `0.75`.)*
 
-### PlayerRevive (`config/playerrevive-server.json`)
-- `banPlayerAfter`: `false`
-- `bleedOutTime`: `120`–`180` seconds
-- `reviveTime`: `5` seconds
-- `healthAfterRevive`: `6` (3 hearts)
+### PlayerRevive (`config/playerrevive.json`)
+- `bleedTime`: `3000` ticks (150 seconds)
+- `healthAfter`: `6` (3 hearts)
+- Reviving takes about 5 seconds and death never bans, which are the mod's defaults.
 
-### Tectonic (`config/tectonic.json`)
-- Keep valleys wide and rivers broad for cavalry charges and HYW warships; soften extreme jagged cliffs if needed.
+### FTB Chunks (`config/ftbchunks-world.snbt`)
+- `def_allow_explosions`: `true`, so enemy cannons can breach claimed fortress walls. This is the default for new teams.
+- `max_force_loaded_chunks`: `25`, the mod's default.
 
-### Xaero's Minimap
-- Optionally enable fair-play / disable hostile radar dots so scouting, watchtowers, and **Freecam** recon matter.
+### Sophisticated Backpacks (`kubejs/server_scripts/low_fantasy_balance.js`)
+- The Inception Upgrade and stack upgrades above tier 2 have no recipes, so horse-drawn supply carts (*AstikorCarts Redux*) and warehouses stay essential.
 
-### FTB Chunks (`defaultconfigs/ftbchunks-world.snbt`)
-- Set `max_force_loaded_chunks` to `16`–`25` per team so your Town Hall workers stay active while you campaign abroad.
-- Toggle `allow_explosions_in_protected_chunks` to `true` if you want enemy faction cannons to be able to breach your own fortress walls.
-
-### Sophisticated Backpacks (`config/sophisticatedbackpacks-server.toml`)
-- Disable `inception_upgrade` and cap stack upgrades at tier 1–2 so horse-drawn supply carts (*AstikorCarts Redux*) and warehouses stay essential.
+### Not set by the pack
+- **Tectonic** (`config/tectonic.json`): keep valleys wide and rivers broad for cavalry charges and HYW warships. Changes only affect new chunks, so settle them before pre-generating the map.
+- **Xaero's Minimap**: optionally enable fair-play / disable hostile radar dots so scouting, watchtowers, and **Freecam** recon matter.
 
 ---
 
