@@ -1,0 +1,13 @@
+name = "Hundred Years Warfare"
+filename = "HundredYearsWar-0.8.1r-fix2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sGwWd97l/versions/y7c8GW5y/HundredYearsWar-0.8.1r-fix2-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "9a9a1bfb7e5a705a2bb0eee2ade1e8770126c8a24576b1a56e9a4a27f9d8cafa7e2be44ec88e2769b57a6142a2bc6deed4103f3c4d1955b42c5079c6a34b0857"
+
+[update]
+[update.modrinth]
+mod-id = "sGwWd97l"
+version = "y7c8GW5y"

@@ -1,0 +1,2 @@
+# Keep LF line endings so Packwiz SHA256 hashes never break across Windows/Linux
+* text=auto eol=lf

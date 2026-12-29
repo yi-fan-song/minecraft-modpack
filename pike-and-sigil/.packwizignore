@@ -1,0 +1,7 @@
+# Exclude repo docs and metadata from Packwiz client/server installs
+README.md
+docs/**
+.gitignore
+.gitattributes
+.packwizignore
+*.mrpack
