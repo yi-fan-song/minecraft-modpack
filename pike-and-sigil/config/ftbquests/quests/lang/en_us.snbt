@@ -1,0 +1,351 @@
+{
+	file.title: "Pike and Sigil"
+	chapter_group.A1B2C3D400001001.title: "&6Campaign & Warfare"
+	chapter_group.A1B2C3D400001002.title: "&bArms, Magic & Logistics"
+	chapter.A1B2C3D400001003.title: "1. Welcome & Co-op Setup"
+	chapter.A1B2C3D400001003.chapter_subtitle: [
+		"Learn the pack essentials, co-op teams, voice chat, and controls."
+	]
+	quest.A1B2C3D400001004.title: "Welcome to Pike & Sigil"
+	quest.A1B2C3D400001004.quest_subtitle: "Co-op Pike & Shot + Low-Fantasy Grand Strategy"
+	quest.A1B2C3D400001004.quest_desc: [
+		"Welcome, Commander! &6Pike and Sigil&r blends &eHundred Years Warfare&r armies, &eMusket Mod&r black-powder volleys, &eBetter Combat&r melee, and grounded &bLow-Fantasy magic&r."
+		""
+		"&6Suggested Co-op Officer Roles:&r"
+		"- &eField Marshal:&r RTS formations, cavalry & diplomacy"
+		"- &eMaster Gunner:&r Muskets, cannons, trebuchets & warships"
+		"- &bBattle-Mage:&r Tactical Holy heals, Ice slows & combat revives"
+		"- &aQuartermaster:&r HYW workers, warehouses, kitchens & castles"
+		""
+		"&7Tip: Open &fControls&7 and use &fControlling&7 to search by key and resolve any overlapping binds right away.&r"
+	]
+	task.A1B2C3D40000100B.title: "Ready to lead the Free Company"
+	quest.A1B2C3D400001005.title: "Squad Up: FTB Teams & Chunks"
+	quest.A1B2C3D400001005.quest_subtitle: "Share quest progress and protect your stronghold"
+	quest.A1B2C3D400001005.quest_desc: [
+		"Play as one united company by joining the same &6FTB Team&r:"
+		""
+		"1. Open the &eFTB Teams&r button (top-left of your inventory) or run &b/ftbteams party create&r."
+		"2. Invite your friends so all quest progress and chunk claims are shared."
+		"3. Open &eFTB Chunks&r to claim your Town Hall and &eShift+Click&r claimed chunks to &aforce-load&r them so your HYW workers keep producing while you campaign."
+	]
+	task.A1B2C3D40000100D.title: "Joined or created our FTB Team"
+	quest.A1B2C3D400001006.title: "Revives, Voice Chat & Lootr"
+	quest.A1B2C3D400001006.quest_subtitle: "Co-op survival tools"
+	quest.A1B2C3D400001006.quest_desc: [
+		"&cPlayerRevive:&r Reaching 0 HP puts you in a downed bleedout state instead of instant death. Teammates can hold &eRight-Click&r on you to revive you mid-battle!"
+		""
+		"&bSimple Voice Chat:&r Press &eV&r to configure your mic/proximity chat and &eG&r to create an Officer Radio Group."
+		""
+		"&6Lootr:&r Every dungeon, fortress, and wizard tower chest gives &ainstanced loot&r to every player—everyone can loot the same chest!"
+	]
+	task.A1B2C3D40000100F.title: "Understood Revive, Voice & Lootr"
+	quest.A1B2C3D400001007.title: "War-Room Map & Recon"
+	quest.A1B2C3D400001007.quest_subtitle: "Xaero's Map, Freecam & Distant Horizons"
+	quest.A1B2C3D400001007.quest_desc: [
+		"&eXaero's World Map (&fM&e):&r Use it as your strategic war map to chart &aTectonic&r valleys, wide navigable rivers, and rival settlements. Press &eN&r to drop waypoints."
+		""
+		"&bFreecam:&r Natively integrated with Hundred Years Warfare—scout enemy fortifications and inspect cannon breaches from above."
+		""
+		"&6Distant Horizons:&r Renders distant keeps and coastlines far beyond normal view distance."
+	]
+	task.A1B2C3D400001011.title: "Checked the War-Room Map"
+	quest.A1B2C3D400001008.title: "Better Combat & Horseman"
+	quest.A1B2C3D400001008.quest_subtitle: "Frontline melee and cavalry charges"
+	quest.A1B2C3D400001008.quest_desc: [
+		"&6Better Combat&r overhauls melee with multi-hit combos, true weapon reach, and cleaving arcs—natively integrated with Hundred Years Warfare units."
+		""
+		"&eHorseman&r improves mounted warfare: horses can now &bswim across rivers&r without kicking you off and pass smoothly through leaves."
+		""
+		"Craft an &fIron Sword&r to kick off your armory (we'll upgrade to Epic Knights steel & pikes in Chapter 3!)."
+	]
+	chapter.A1B2C3D400001015.title: "2. Hundred Years Warfare"
+	chapter.A1B2C3D400001015.chapter_subtitle: [
+		"Command RTS armies, workers, warehouses, buildings, sieges & war fleets."
+	]
+	quest.A1B2C3D400001016.title: "The HundredYearsWar Manual"
+	quest.A1B2C3D400001016.quest_subtitle: "Your in-game field manual"
+	quest.A1B2C3D400001016.quest_desc: [
+		"Craft and read the &6HundredYearsWar Manual&r—it documents unit counters, recruitment, siege mechanics, and latest controls directly in-game."
+		""
+		"&7Tip: Search &f@hundred&7 in JEI anytime to inspect every craftable workstation, firearm, and tool.&r"
+	]
+	quest.A1B2C3D400001017.title: "Command Staff & RTS Mode"
+	quest.A1B2C3D400001017.quest_subtitle: "Directing formations like Age of Empires"
+	quest.A1B2C3D400001017.quest_desc: [
+		"Craft the &6Command Staff&r to direct troops in first-person or switch to top-down &bRTS Mode&r."
+		""
+		"&eKey Controls (check Controls -> Hundred Years Warfare):&r"
+		"- &fToggle RTS Mode:&r Switch to overhead tactical camera"
+		"- &fCommand Wheel:&r Hold for quick orders & All Forces panel"
+		"- &fFormation Wheel:&r Change unit formations & facing"
+		"- &fLeft-Click Battle Flags&r in RTS view to select an entire formation"
+		""
+		"&cCo-op Important:&r Align all squadmates to the &esame HYW team/faction&r so allied soldiers and cannons never friendly-fire!"
+	]
+	quest.A1B2C3D400001018.title: "HYW Build Mode & Castle Gates"
+	quest.A1B2C3D400001018.quest_subtitle: "How to place and construct HYW buildings"
+	quest.A1B2C3D400001018.quest_desc: [
+		"Want to build Hundred Years Warfare structures in survival?"
+		""
+		"1. Check &eControls -> Hundred Years Warfare&r for &bBuild Mode Toggle&r (plus &fRepair Building&r and &fDemolish Building&r)."
+		"2. Toggle &bBuild Mode&r to preview and place settlement structures on flat ground, then confirm placement so your workers can construct them."
+		"3. Craft a functional &6Castle Gate (Opens Upward)&r to secure your curtain wall!"
+		""
+		"&7(In Creative mode, the &fBuilding Tool&7 lets you save and place custom building templates.)&r"
+	]
+	quest.A1B2C3D400001019.title: "The Warehouse Network"
+	quest.A1B2C3D400001019.quest_subtitle: "Centralized settlement storage"
+	quest.A1B2C3D400001019.quest_desc: [
+		"Workers need a central supply hub inspired by *Ancient Warfare 2*:"
+		""
+		"- Place a &6Warehouse Control&r block as the brain of your depot."
+		"- Surround or connect it with &eWarehouse Storage&r blocks."
+		"- Configure the Warehouse range in its GUI so nearby worker workstations automatically deposit harvests and pull supplies."
+	]
+	quest.A1B2C3D40000101A.title: "Worker Workstations"
+	quest.A1B2C3D40000101A.quest_subtitle: "Automate farming, timber, mining & crafting"
+	quest.A1B2C3D40000101A.quest_desc: [
+		"Build out your settlement economy with specialized workstations:"
+		""
+		"- &aFarming Workstation&r + Farmer worker"
+		"- &6Lumber Workstation&r + Lumberjack worker"
+		"- &7Mining Workstation&r + Miner worker"
+		"- &bCrafting Workstation&r + Craftsman worker"
+		""
+		"&7(There are also Breeding and Fishing workstations to expand your town!)"
+	]
+	quest.A1B2C3D40000101B.title: "Supply Points & Porter Routes"
+	quest.A1B2C3D40000101B.quest_subtitle: "Keep frontlines and workshops connected"
+	quest.A1B2C3D40000101B.quest_desc: [
+		"Use a &6Transport Workstation&r, &eTransport Order&r, and &bSupply Point&r to move materials automatically between workstations and warehouses."
+		""
+		"&eHow Routes Work:&r Bind stops with a &fTransport Order&r (routes work within a &f50-block&r distance limit) and assign a &aPorter&r to haul items along the route!"
+	]
+	quest.A1B2C3D40000101C.title: "Combined Arms & Counters"
+	quest.A1B2C3D40000101C.quest_subtitle: "Master the medieval battlefield triangle"
+	quest.A1B2C3D40000101C.quest_desc: [
+		"Hundred Years Warfare units follow tactical counter relationships:"
+		""
+		"- &eSpearmen / Pikemen&r counter &cCavalry&r charges"
+		"- &cCavalry&r flank and crush &aArchers & Musketeers&r"
+		"- &aArchers, Crossbowmen & Matchlocks&r shred slow &7Infantry&r"
+		"- &bShieldmen&r soak volley fire (use &fToggle Shield Mode&r!)"
+		""
+		"Explore European (English/French), Chinese (Zhuge Nu, Fire Lancers), and Japanese (Samurai, Yumi Ashigaru) rosters as your company grows!"
+	]
+	task.A1B2C3D400001037.title: "Studied combined-arms counters"
+	quest.A1B2C3D40000101D.title: "Siege Engines & War Fleets"
+	quest.A1B2C3D40000101D.quest_subtitle: "Breach stone walls and rule the seas"
+	quest.A1B2C3D40000101D.quest_desc: [
+		"&6Artillery & Siegecraft:&r Pair &eSiege Engineers&r with Trebuchets, Mangonels, Fixed Ballistas, Cannons, or Great Bombards. Use the &cAttack Position&r hotkey to bombard castle walls—cannonballs punch clean debris breaches!"
+		""
+		"&bNaval Fleets:&r Field HYW warships (Galleys, War Cogs, Carracks, War Junks, Atakebune, and the massive &6Grand Baochuan&r). Command fleets in RTS mode with &fRight-Click&r to sail and &fCtrl + Right-Click&r to engage enemies."
+	]
+	task.A1B2C3D400001039.title: "Prepared for Siege & Naval Warfare"
+	chapter.A1B2C3D40000103A.title: "3. Pike, Steel & Black Powder"
+	chapter.A1B2C3D40000103A.chapter_subtitle: [
+		"Master Epic Knights armor, polearms, Musket Mod & HYW early firearms."
+	]
+	quest.A1B2C3D40000103B.title: "Forging Medieval Steel"
+	quest.A1B2C3D40000103B.quest_subtitle: "Epic Knights metallurgy"
+	quest.A1B2C3D40000103B.quest_desc: [
+		"&6Epic Knights&r adds authentic 14th-16th century steel armor, shields, crossbows, and polearms with full &eBetter Combat&r animations."
+		""
+		"Check JEI for &fSteel Ingot&r smelting (blast iron + coal) to unlock superior weapons and plate armor."
+	]
+	quest.A1B2C3D40000103C.title: "The Pike & Halberd"
+	quest.A1B2C3D40000103C.quest_subtitle: "Long reach stops cavalry dead"
+	quest.A1B2C3D40000103C.quest_desc: [
+		"Polearms like the &6Pike&r, &eHalberd&r, and &eRanseur&r give extended reach under Better Combat—ideal for fighting alongside your HYW spearmen."
+		""
+		"Craft a &fSteel Pike&r (or check JEI for Concave Halberds, Zweihanders, and Bastard Swords)."
+	]
+	quest.A1B2C3D40000103D.title: "Steel Plate & Helmets"
+	quest.A1B2C3D40000103D.quest_subtitle: "Built to survive arrow volleys"
+	quest.A1B2C3D40000103D.quest_desc: [
+		"Hammer &fSteel Ingots&r into &6Steel Plates&r to forge historical Knight Armor, Crusader sets, Sallets, and Armets."
+		""
+		"Pair heavy plate with a shield or &ePavise&r when storming a breached gatehouse."
+	]
+	quest.A1B2C3D40000103E.title: "Saltpeter & Black Powder"
+	quest.A1B2C3D40000103E.quest_subtitle: "Custom Pike & Sigil powder logistics"
+	quest.A1B2C3D40000103E.quest_desc: [
+		"Supplying musketeers and cannons shouldn't require a vanilla Creeper farm!"
+		""
+		"This pack includes &6custom KubeJS black-powder recipes&r:"
+		"- &eField Powder (x3):&r 2 Charcoal + 2 Bone Meal + 1 Redstone"
+		"- &6Refined Powder (x6):&r 3 Charcoal + 2 Bone Meal + 1 Blaze Powder"
+		""
+		"Craft at least 6 Gunpowder to supply your first volley."
+	]
+	quest.A1B2C3D40000103F.title: "Cartridges & Flintlock Pistol"
+	quest.A1B2C3D40000103F.quest_subtitle: "Musket Mod basics"
+	quest.A1B2C3D40000103F.quest_desc: [
+		"&6Musket Mod&r adds slow-reloading, high-impact black-powder firearms:"
+		""
+		"1. Craft &ePaper Cartridges&r (your ammo)."
+		"2. Hold &eRight-Click&r with a firearm to load it (you move slowly while loading—stay behind your pikemen!)."
+		"3. Click &eRight-Click&r again to fire a devastating shot."
+		""
+		"Start with a compact &fFlintlock Pistol&r (great offhand or cavalry sidearm!)."
+	]
+	quest.A1B2C3D400001040.title: "The Line Musket"
+	quest.A1B2C3D400001040.quest_subtitle: "Fire volleys, then fix bayonets"
+	quest.A1B2C3D400001040.quest_desc: [
+		"Craft the full-length &6Musket&r for long-range armor-piercing volleys. You can later upgrade it with a &eBayonet&r (for melee defense!) or a &bScope&r, or craft a &cBlunderbuss&r for close-quarters wall defense."
+	]
+	quest.A1B2C3D400001041.title: "HYW Handgonnes & Matchlocks"
+	quest.A1B2C3D400001041.quest_subtitle: "Native Hundred Years Warfare firearms"
+	quest.A1B2C3D400001041.quest_desc: [
+		"Hundred Years Warfare also includes its own historical firearms: the early &6Handgonne&r and upgraded &eMatchlock&r, firing HYW &fBullets&r."
+		""
+		"Craft a &fHandgonne&r and &fBullets&r to try out HYW's native gunplay alongside your Musket Mod arsenal!"
+	]
+	chapter.A1B2C3D400001058.title: "4. Low-Fantasy Battle-Magic"
+	chapter.A1B2C3D400001058.chapter_subtitle: [
+		"Master Iron's Spells 'n Spellbooks as a tactical battlefield specialist."
+	]
+	quest.A1B2C3D400001059.title: "Arcane Foundations"
+	quest.A1B2C3D400001059.quest_subtitle: "Low-Fantasy magic doctrine"
+	quest.A1B2C3D400001059.quest_desc: [
+		"&bIron's Spells 'n Spellbooks&r is natively integrated with Hundred Years Warfare—but in &6Pike and Sigil&r, baseline spell power (0.8x) and mana regen (0.75x) are tuned for &eLow-Fantasy&r."
+		""
+		"Magic won't solo-wipe an entire army; instead, a &bBattle-Mage&r is a deadly force multiplier: healing wounded vanguard squads, slowing enemy cavalry with Ice, or blasting a breach with Fire."
+		""
+		"Gather &bArcane Essence&r from Wizard Towers, Evoker Forts, Catacombs, or hostile mages."
+	]
+	quest.A1B2C3D40000105A.title: "Your First Spellbook"
+	quest.A1B2C3D40000105A.quest_subtitle: "Equipping and casting spells"
+	quest.A1B2C3D40000105A.quest_desc: [
+		"Craft a &6Flimsy Journal (Copper Spell Book)&r to hold your first spells:"
+		""
+		"1. Equip it in your &bCurios Spellbook slot&r (click the little ring icon on your player model in inventory)."
+		"2. Hold &eR&r to open the &bSpell Wheel&r and pick an inscribed spell."
+		"3. Press your &eCast Spell&r keybind (default &fV&r or &fMouse 4&r) to cast!"
+		""
+		"&7Tip: If R conflicts with Small Ships sails, rebind one using Controlling.&r"
+	]
+	quest.A1B2C3D40000105B.title: "The Inscription Table"
+	quest.A1B2C3D40000105B.quest_subtitle: "Slotting scrolls into your tome"
+	quest.A1B2C3D40000105B.quest_desc: [
+		"Looted scrolls can be cast once directly—or permanently &binscribed&r into your Spellbook at an &6Inscription Table&r!"
+		""
+		"Place your Spellbook in the table, drag scrolls into its slots, and swap spells freely between campaigns."
+	]
+	quest.A1B2C3D40000105C.title: "Alchemist Cauldron & Scroll Forge"
+	quest.A1B2C3D40000105C.quest_subtitle: "Salvaging ink and crafting targeted spells"
+	quest.A1B2C3D40000105C.quest_desc: [
+		"Don't throw away unwanted spell scrolls!"
+		""
+		"1. Place an &6Alchemist Cauldron&r over a campfire/fire, fill it with water, and drop spare scrolls inside to brew &bArcane Ink&r (bottle it with glass bottles)."
+		"2. Use a &eScroll Forge&r with Paper + Ink + a School Focus (e.g., Divine Pearl for &eHoly&r, Frozen Bone for &bIce&r, Blaze Rod for &cFire&r) to craft the exact support spells your squad needs!"
+	]
+	quest.A1B2C3D40000105D.title: "Arcane Anvil & Imbuement"
+	quest.A1B2C3D40000105D.quest_subtitle: "Level up spells and enchant steel"
+	quest.A1B2C3D40000105D.quest_desc: [
+		"The &6Arcane Anvil&r lets you:"
+		"- Combine two identical scrolls of the same level to upgrade them."
+		"- &bImbue&r a spell directly onto a sword or pike so even melee officers can trigger a tactical cast!"
+		"- Apply Upgrade Orbs to armor and spellbooks."
+	]
+	quest.A1B2C3D40000105E.title: "Battle-Mage Doctrine & Endgame Bosses"
+	quest.A1B2C3D40000105E.quest_subtitle: "From field apothecary to relic hunter"
+	quest.A1B2C3D40000105E.quest_desc: [
+		"Upgrade to an &6Ironbound Tome&r (more spell slots & higher rarity capacity)."
+		""
+		"&eCo-op Role Tips:&r"
+		"- &eHoly&r heals & Fortify keep your frontline Marshal alive."
+		"- &bIce / Nature&r spells slow enemy knights so Musketeers get an extra volley."
+		"- Raid &7The Catacombs&r to battle &cThe Dead King&r, and prepare an elite co-op party for &6Tyros, First Flamebearer&r!"
+	]
+	chapter.A1B2C3D400001071.title: "5. Ships, Wagons & Camp Life"
+	chapter.A1B2C3D400001071.chapter_subtitle: [
+		"Master Small Ships, AstikorCarts supply wagons, storage & Farmer's Delight."
+	]
+	quest.A1B2C3D400001072.title: "The Dockyard (Fast Water Travel)"
+	quest.A1B2C3D400001072.quest_subtitle: "Why vanilla boats are slow—and how to build real ships"
+	quest.A1B2C3D400001072.quest_desc: [
+		"&6Small Ships&r intentionally slows vanilla wooden boats by ~75% so you graduate to proper vessels!"
+		""
+		"1. Craft a &6Dockyard&r block."
+		"2. Place it on the shore facing &bdeep, open water&r."
+		"3. Right-click the Dockyard, choose your ship type and wood, have the materials in your inventory, and click &aBuild ship&r!"
+	]
+	quest.A1B2C3D400001073.title: "Fastest Ship: The Galley & Wind"
+	quest.A1B2C3D400001073.quest_subtitle: "Master oars and 4-step sails"
+	quest.A1B2C3D400001073.quest_desc: [
+		"&aFastest Overall:&r Build a &6Galley&r—hold &eRight-Click&r to row with oars! Oars completely ignore headwinds."
+		"&bIce Waters:&r Build a &eDrakkar&r to smash through ice sheets."
+		"&6Cargo & War:&r Cogs, Briggs, Caravels & Galleons sail fast with a tailwind."
+		""
+		"&eSailing Controls:&r Right-click helm -> &fR&r to unfurl sails -> tap &fW&r up to 4 times for full sail -> &fA/D&r to steer. Run &b/smallships wind&r to check wind direction!"
+	]
+	quest.A1B2C3D400001074.title: "Naval Broadsides"
+	quest.A1B2C3D400001074.quest_subtitle: "Arm your Cog or Brigg"
+	quest.A1B2C3D400001074.quest_desc: [
+		"Mount &6Ship Cannons&r onto a Cog (up to 4) or Brigg (up to 10) and load &eCannon Balls&r into the ship inventory to rain fire on coastal forts and rival fleets!"
+	]
+	quest.A1B2C3D400001075.title: "Horse-Drawn Supply Wagons"
+	quest.A1B2C3D400001075.quest_subtitle: "AstikorCarts Redux logistics"
+	quest.A1B2C3D400001075.quest_desc: [
+		"Craft &6Wheels&r to build any wood variant of the &eSupply Cart&r (54 inventory slots!), &eAnimal Cart&r (2 passenger seats), or &aPlow / Seed Drill / Reaper&r."
+		""
+		"Ride a horse near your cart and press the &bAction / Attach Cart&r keybind (check Controls) to hitch it up and haul gunpowder, rations, and loot to the front line!"
+	]
+	quest.A1B2C3D400001076.title: "Field Packs & Linked Storage"
+	quest.A1B2C3D400001076.quest_subtitle: "Sophisticated Backpacks & Storage"
+	quest.A1B2C3D400001076.quest_desc: [
+		"&6Sophisticated Backpacks:&r Equip a field pack in your Curios back slot (press &eB&r to open) and enhance it with &fUpgrade Bases&r."
+		""
+		"&eSophisticated Storage:&r Upgrade vanilla chests/barrels and link your whole armory to one &bStorage Controller&r so your Quartermaster can deposit loot in one click."
+	]
+	quest.A1B2C3D400001077.title: "The Campaign Kitchen"
+	quest.A1B2C3D400001077.quest_subtitle: "Farmer's Delight rations & feast buffs"
+	quest.A1B2C3D400001077.quest_desc: [
+		"An army marches on its stomach! Set up a &6Farmer's Delight&r field kitchen:"
+		""
+		"- Place a &eCooking Pot&r directly on top of a lit &cStove&r (or campfire)."
+		"- Use a &fCutting Board&r + Knife to prep meats, tomatoes, cabbages, and onions."
+		"- Hearty stews and feasts grant &aNourishment&r (prevents hunger drain!) and &aComfort&r (natural health regen even when not full)!"
+	]
+	chapter.A1B2C3D40000108D.title: "6. Fortresses & Engineering"
+	chapter.A1B2C3D40000108D.chapter_subtitle: [
+		"Build castle bridges, portcullises, banners, and siege-ready keeps."
+	]
+	quest.A1B2C3D40000108E.title: "Army-Wide Bridges"
+	quest.A1B2C3D40000108E.quest_subtitle: "Macaw's Bridges across Tectonic rivers"
+	quest.A1B2C3D40000108E.quest_desc: [
+		"Tectonic creates wide rivers and deep valleys—build bridges wide enough for marching columns and horse-drawn carts using &6Macaw's Bridges&r!"
+		""
+		"Craft &ePliers&r to toggle railings/end-posts on bridges, and build sturdy &fStone Brick Bridges&r across your castle moat."
+	]
+	quest.A1B2C3D40000108F.title: "Portcullises, Ropes & Banners"
+	quest.A1B2C3D40000108F.quest_subtitle: "Supplementaries & Macaw's architecture"
+	quest.A1B2C3D40000108F.quest_desc: [
+		"&6Supplementaries&r and the &eMacaw's&r suite (Doors, Roofs, Fences/Walls, Trapdoors) give your stronghold medieval character and real utility:"
+		""
+		"- &fIron Gates:&r Tall redstone-friendly portcullis bars"
+		"- &fRope:&r Climbable siege ropes you can lower down walls"
+		"- &fFlags & Notice Boards:&r Mark company territories & post co-op orders"
+	]
+	quest.A1B2C3D400001090.title: "Siege Walls & Anti-Creeper Rule"
+	quest.A1B2C3D400001090.quest_subtitle: "Built for cannons, safe from creepers"
+	quest.A1B2C3D400001090.quest_desc: [
+		"Good news for builders: in &6Pike and Sigil&r, our KubeJS script disables &aCreeper block griefing&r so random mobs won't ruin your town overnight."
+		""
+		"&cHowever, HYW cannons and trebuchets WILL smash walls!&r Build thick stone curtain walls, flanking towers for musketeers, and recessed gatehouses so your fortress holds under real siege."
+	]
+	task.A1B2C3D40000109B.title: "Ready to fortify our realm"
+	quest.A1B2C3D400001091.title: "March to Conquest"
+	quest.A1B2C3D400001091.quest_subtitle: "The realm awaits your banner"
+	quest.A1B2C3D400001091.quest_desc: [
+		"You now know every core system in &6Pike and Sigil&r!"
+		""
+		"&eEndgame Goals for Your Co-op Company:&r"
+		"1. Establish a self-sustaining fortified capital with HYW workers & warehouses."
+		"2. Assault major HYW strongholds (like the &cRed Palace&r) with combined arms & naval fleets."
+		"3. Descend into &bThe Catacombs&r to slay &cThe Dead King&r and challenge &6Tyros&r!"
+	]
+	task.A1B2C3D40000109E.title: "Sound the warhorns!"
+}

@@ -5,6 +5,42 @@ file = "config/ftbchunks-world.snbt"
 hash = "0ab03ea8d42dc91979d8ea3d6cfaf7378b1c79b3f9c01576d8c51258e0847f78"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "b3bf920fec4af880beab6780ac736525e880a73bc715108af9a313bededf56f4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/01_welcome_coop.snbt"
+hash = "9e6e2fc723dac0d842d3a415c03b289c6dc91ba8df986925f7c7e7cedf3068d4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/02_hundred_years_war.snbt"
+hash = "a30583e145f551f73a81f5429dd4d16a7ae2e4c1c8c9ec0b246c45895514d06f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/03_pike_and_shot.snbt"
+hash = "c7ace449d203a95b39b0a2af2a3156265e04c768def5aa12bde500e6c183728b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/04_arcane_arts.snbt"
+hash = "5b002c5053b2a8c0234e8e43cc0004a97cc91200d8cbd3df8839b75f18a57417"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/05_ships_and_logistics.snbt"
+hash = "65e67386cace820e1ede0490f39730466c725438dd053dc17da6921dd88c1de4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/06_fortress_building.snbt"
+hash = "6373e707fe183b1a1327b584376ae678ce6871ce6cd353386b0dac43f3e4b08f"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "55082a3caaca125fb9000b9468004577d4ac6c293db92952a559e25c91b4246a"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "65818c7c1f435ae95a44982956cf34294afeb0b0dc938e64097a33de0da5fffb"
+
+[[files]]
 file = "config/irons_spellbooks_spell_config/irons_spellbooks/angel_wing.json"
 hash = "e463e7f082e2fc8bab9e97e7574dca72dcd27a6e301f64effc99ed67df0182e9"
 

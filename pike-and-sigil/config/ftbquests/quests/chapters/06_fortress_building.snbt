@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "06_fortress_building"
+	group: "A1B2C3D400001002"
+	icon: {
+		id: "mcwbridges:stone_brick_bridge"
+	}
+	id: "A1B2C3D40000108D"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mcwbridges:stone_brick_bridge"
+			}
+			id: "A1B2C3D40000108E"
+			shape: "hexagon"
+			size: 1.2d
+			rewards: [
+				{
+					count: 8
+					id: "A1B2C3D400001092"
+					item: {
+						count: 1
+						id: "mcwbridges:stone_brick_bridge"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001093"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001094"
+					item: {
+						count: 1
+						id: "mcwbridges:pliers"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "A1B2C3D400001095"
+					item: {
+						count: 1
+						id: "mcwbridges:stone_brick_bridge"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000108E"]
+			icon: {
+				id: "supplementaries:flag_white"
+			}
+			id: "A1B2C3D40000108F"
+			rewards: [
+				{
+					count: 2
+					id: "A1B2C3D400001096"
+					item: {
+						count: 1
+						id: "supplementaries:flag_white"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001097"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "A1B2C3D400001098"
+					item: {
+						count: 1
+						id: "supplementaries:iron_gate"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "A1B2C3D400001099"
+					item: {
+						count: 1
+						id: "supplementaries:rope"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000108F"]
+			icon: {
+				id: "minecraft:stone_bricks"
+			}
+			id: "A1B2C3D400001090"
+			rewards: [
+				{
+					id: "A1B2C3D40000109A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000109B"
+					type: "checkmark"
+				}
+			]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001090"]
+			icon: {
+				id: "hundred_years_war:conquerors_staff"
+			}
+			id: "A1B2C3D400001091"
+			shape: "octagon"
+			size: 1.3d
+			rewards: [
+				{
+					count: 4
+					id: "A1B2C3D40000109C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000109D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000109E"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+}

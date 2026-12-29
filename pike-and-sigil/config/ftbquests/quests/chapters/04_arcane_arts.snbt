@@ -1,0 +1,223 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "04_arcane_arts"
+	group: "A1B2C3D400001002"
+	icon: {
+		id: "irons_spellbooks:iron_spell_book"
+	}
+	id: "A1B2C3D400001058"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+			}
+			id: "A1B2C3D400001059"
+			shape: "hexagon"
+			size: 1.2d
+			rewards: [
+				{
+					count: 4
+					id: "A1B2C3D40000105F"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001060"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "A1B2C3D400001061"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001059"]
+			icon: {
+				id: "irons_spellbooks:copper_spell_book"
+			}
+			id: "A1B2C3D40000105A"
+			rewards: [
+				{
+					count: 2
+					id: "A1B2C3D400001062"
+					item: {
+						count: 1
+						id: "irons_spellbooks:common_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001063"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001064"
+					item: {
+						count: 1
+						id: "irons_spellbooks:copper_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000105A"]
+			icon: {
+				id: "irons_spellbooks:inscription_table"
+			}
+			id: "A1B2C3D40000105B"
+			rewards: [
+				{
+					id: "A1B2C3D400001065"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001066"
+					item: {
+						count: 1
+						id: "irons_spellbooks:inscription_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D40000105A"]
+			icon: {
+				id: "irons_spellbooks:scroll_forge"
+			}
+			id: "A1B2C3D40000105C"
+			rewards: [
+				{
+					count: 2
+					id: "A1B2C3D400001067"
+					item: {
+						count: 1
+						id: "irons_spellbooks:uncommon_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001068"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001069"
+					item: {
+						count: 1
+						id: "irons_spellbooks:alchemist_cauldron"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000106A"
+					item: {
+						count: 1
+						id: "irons_spellbooks:scroll_forge"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A1B2C3D40000105B", "A1B2C3D40000105C"]
+			icon: {
+				id: "irons_spellbooks:arcane_anvil"
+			}
+			id: "A1B2C3D40000105D"
+			rewards: [
+				{
+					id: "A1B2C3D40000106B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:graybeard_staff"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000106C"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000106D"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000105D"]
+			icon: {
+				id: "irons_spellbooks:iron_spell_book"
+			}
+			id: "A1B2C3D40000105E"
+			rewards: [
+				{
+					id: "A1B2C3D40000106E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:rare_ink"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000106F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001070"
+					item: {
+						count: 1
+						id: "irons_spellbooks:iron_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

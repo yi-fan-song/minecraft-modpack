@@ -1,0 +1,318 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "02_hundred_years_war"
+	group: "A1B2C3D400001001"
+	icon: {
+		id: "hundred_years_war:command_staff"
+	}
+	id: "A1B2C3D400001015"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "hundred_years_war:conquerors_manual"
+			}
+			id: "A1B2C3D400001016"
+			shape: "hexagon"
+			size: 1.2d
+			rewards: [
+				{
+					id: "A1B2C3D40000101E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000101F"
+					item: {
+						count: 1
+						id: "hundred_years_war:conquerors_manual"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001016"]
+			icon: {
+				id: "hundred_years_war:command_staff"
+			}
+			id: "A1B2C3D400001017"
+			rewards: [
+				{
+					count: 2
+					id: "A1B2C3D400001020"
+					item: {
+						count: 1
+						id: "hundred_years_war:scroll_militia"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001021"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001022"
+					item: {
+						count: 1
+						id: "hundred_years_war:command_staff"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001017"]
+			icon: {
+				id: "hundred_years_war:upward_castle_gate"
+			}
+			id: "A1B2C3D400001018"
+			rewards: [
+				{
+					count: 32
+					id: "A1B2C3D400001023"
+					item: {
+						count: 1
+						id: "minecraft:stone_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001024"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001025"
+					item: {
+						count: 1
+						id: "hundred_years_war:upward_castle_gate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001017"]
+			icon: {
+				id: "hundred_years_war:warehouse_control"
+			}
+			id: "A1B2C3D400001019"
+			rewards: [
+				{
+					count: 4
+					id: "A1B2C3D400001026"
+					item: {
+						count: 1
+						id: "hundred_years_war:warehouse_storage"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001027"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001028"
+					item: {
+						count: 1
+						id: "hundred_years_war:warehouse_control"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "A1B2C3D400001029"
+					item: {
+						count: 1
+						id: "hundred_years_war:warehouse_storage"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001019"]
+			icon: {
+				id: "hundred_years_war:crafting_workstation"
+			}
+			id: "A1B2C3D40000101A"
+			rewards: [
+				{
+					id: "A1B2C3D40000102A"
+					item: {
+						count: 1
+						id: "hundred_years_war:scroll_farmer"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000102B"
+					item: {
+						count: 1
+						id: "hundred_years_war:scroll_lumberjack"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000102C"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000102D"
+					item: {
+						count: 1
+						id: "hundred_years_war:farming_workstation"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000102E"
+					item: {
+						count: 1
+						id: "hundred_years_war:lumber_workstation"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000102F"
+					item: {
+						count: 1
+						id: "hundred_years_war:crafting_workstation"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000101A"]
+			icon: {
+				id: "hundred_years_war:transport_workstation"
+			}
+			id: "A1B2C3D40000101B"
+			rewards: [
+				{
+					id: "A1B2C3D400001030"
+					item: {
+						count: 1
+						id: "hundred_years_war:scroll_porter"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001031"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001032"
+					item: {
+						count: 1
+						id: "hundred_years_war:transport_workstation"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001033"
+					item: {
+						count: 1
+						id: "hundred_years_war:transport_order"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001034"
+					item: {
+						count: 1
+						id: "hundred_years_war:supply_point"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001017"]
+			icon: {
+				id: "hundred_years_war:scroll_spear_man"
+			}
+			id: "A1B2C3D40000101C"
+			rewards: [
+				{
+					id: "A1B2C3D400001035"
+					item: {
+						count: 1
+						id: "hundred_years_war:scroll_spear_man"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001036"
+					item: {
+						count: 1
+						id: "hundred_years_war:scroll_archer"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001037"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000101C", "A1B2C3D40000101A"]
+			icon: {
+				id: "hundred_years_war:trebuchets"
+			}
+			id: "A1B2C3D40000101D"
+			rewards: [
+				{
+					id: "A1B2C3D400001038"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001039"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+	]
+}

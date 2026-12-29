@@ -1,0 +1,153 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "01_welcome_coop"
+	group: "A1B2C3D400001001"
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "A1B2C3D400001003"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "A1B2C3D400001004"
+			shape: "hexagon"
+			size: 1.3d
+			rewards: [
+				{
+					id: "A1B2C3D400001009"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 8
+					id: "A1B2C3D40000100A"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000100B"
+					type: "checkmark"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001004"]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "A1B2C3D400001005"
+			rewards: [
+				{
+					id: "A1B2C3D40000100C"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000100D"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D400001004"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "A1B2C3D400001006"
+			rewards: [
+				{
+					count: 2
+					id: "A1B2C3D40000100E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000100F"
+					type: "checkmark"
+				}
+			]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A1B2C3D400001005"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "A1B2C3D400001007"
+			rewards: [
+				{
+					id: "A1B2C3D400001010"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001011"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D400001006"]
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "A1B2C3D400001008"
+			rewards: [
+				{
+					id: "A1B2C3D400001012"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001013"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001014"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,249 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "05_ships_and_logistics"
+	group: "A1B2C3D400001002"
+	icon: {
+		id: "smallships:dockyard"
+	}
+	id: "A1B2C3D400001071"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "smallships:dockyard"
+			}
+			id: "A1B2C3D400001072"
+			shape: "hexagon"
+			size: 1.2d
+			rewards: [
+				{
+					id: "A1B2C3D400001078"
+					item: {
+						count: 1
+						id: "smallships:sail"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001079"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000107A"
+					item: {
+						count: 1
+						id: "smallships:dockyard"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D400001072"]
+			icon: {
+				id: "smallships:oak_galley"
+			}
+			id: "A1B2C3D400001073"
+			rewards: [
+				{
+					id: "A1B2C3D40000107B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000107C"
+					item: {
+						count: 1
+						id: "smallships:sail"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D400001073"]
+			icon: {
+				id: "smallships:cannon"
+			}
+			id: "A1B2C3D400001074"
+			rewards: [
+				{
+					count: 12
+					id: "A1B2C3D40000107D"
+					item: {
+						count: 1
+						id: "smallships:cannon_ball"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000107E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000107F"
+					item: {
+						count: 1
+						id: "smallships:cannon"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "A1B2C3D400001080"
+					item: {
+						count: 1
+						id: "smallships:cannon_ball"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D400001072"]
+			icon: {
+				id: "astikorcartsredux:oak_supply_cart"
+			}
+			id: "A1B2C3D400001075"
+			rewards: [
+				{
+					count: 2
+					id: "A1B2C3D400001081"
+					item: {
+						count: 1
+						id: "astikorcartsredux:wheel"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001082"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "A1B2C3D400001083"
+					item: {
+						count: 1
+						id: "astikorcartsredux:wheel"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A1B2C3D400001075"]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "A1B2C3D400001076"
+			rewards: [
+				{
+					count: 2
+					id: "A1B2C3D400001084"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001085"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001086"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001087"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A1B2C3D400001075"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "A1B2C3D400001077"
+			rewards: [
+				{
+					count: 4
+					id: "A1B2C3D400001088"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001089"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D40000108A"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000108B"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000108C"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+	]
+}

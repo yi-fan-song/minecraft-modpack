@@ -1,0 +1,271 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "03_pike_and_shot"
+	group: "A1B2C3D400001002"
+	icon: {
+		id: "musketmod:musket"
+	}
+	id: "A1B2C3D40000103A"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "magistuarmory:steel_ingot"
+			}
+			id: "A1B2C3D40000103B"
+			shape: "hexagon"
+			size: 1.2d
+			rewards: [
+				{
+					count: 4
+					id: "A1B2C3D400001042"
+					item: {
+						count: 1
+						id: "magistuarmory:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001043"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "A1B2C3D400001044"
+					item: {
+						count: 1
+						id: "magistuarmory:steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000103B"]
+			icon: {
+				id: "magistuarmory:steel_pike"
+			}
+			id: "A1B2C3D40000103C"
+			rewards: [
+				{
+					id: "A1B2C3D400001045"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001046"
+					item: {
+						count: 1
+						id: "magistuarmory:steel_pike"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D40000103B"]
+			icon: {
+				id: "magistuarmory:knight_chestplate"
+			}
+			id: "A1B2C3D40000103D"
+			rewards: [
+				{
+					id: "A1B2C3D400001047"
+					item: {
+						count: 1
+						id: "magistuarmory:sallet"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001048"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "A1B2C3D400001049"
+					item: {
+						count: 1
+						id: "magistuarmory:steel_plate"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["A1B2C3D40000103B"]
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "A1B2C3D40000103E"
+			rewards: [
+				{
+					count: 12
+					id: "A1B2C3D40000104A"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000104B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "A1B2C3D40000104C"
+					item: {
+						count: 1
+						id: "minecraft:gunpowder"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["A1B2C3D40000103E"]
+			icon: {
+				id: "musketmod:pistol"
+			}
+			id: "A1B2C3D40000103F"
+			rewards: [
+				{
+					count: 16
+					id: "A1B2C3D40000104D"
+					item: {
+						count: 1
+						id: "musketmod:cartridge"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D40000104E"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "A1B2C3D40000104F"
+					item: {
+						count: 1
+						id: "musketmod:cartridge"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001050"
+					item: {
+						count: 1
+						id: "musketmod:pistol"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D40000103F"]
+			icon: {
+				id: "musketmod:musket_with_bayonet"
+			}
+			id: "A1B2C3D400001040"
+			rewards: [
+				{
+					count: 24
+					id: "A1B2C3D400001051"
+					item: {
+						count: 1
+						id: "musketmod:cartridge"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001052"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001053"
+					item: {
+						count: 1
+						id: "musketmod:musket"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["A1B2C3D40000103E"]
+			icon: {
+				id: "hundred_years_war:matchlock"
+			}
+			id: "A1B2C3D400001041"
+			rewards: [
+				{
+					count: 16
+					id: "A1B2C3D400001054"
+					item: {
+						count: 1
+						id: "hundred_years_war:bullet"
+					}
+					type: "item"
+				}
+				{
+					id: "A1B2C3D400001055"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "A1B2C3D400001056"
+					item: {
+						count: 1
+						id: "hundred_years_war:handgonne"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "A1B2C3D400001057"
+					item: {
+						count: 1
+						id: "hundred_years_war:bullet"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+	]
+}
