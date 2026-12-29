@@ -32,6 +32,14 @@ ServerEvents.recipes(event => {
     ).id('pike_and_sigil:black_powder_refined')
 })
 
+// Supply carts and warehouses should stay essential, so backpacks can't nest
+// upgrades or stack past tier 2. Matching by output also covers the storage
+// conversion recipes from Sophisticated Storage.
+ServerEvents.recipes(event => {
+    event.remove({ output: 'sophisticatedbackpacks:inception_upgrade' })
+    event.remove({ output: /^sophisticatedbackpacks:stack_upgrade_(.*_to_)?(tier_[34]|omega_tier)(_conversion)?$/ })
+})
+
 // 2. KEEP SIEGES DESTRUCTIVE, STOP RANDOM CREEPER GRIEFING
 // Fortress walls should crumble to trebuchets and cannons—not a stray nighttime
 // creeper blowing up your Town Hall warehouse.

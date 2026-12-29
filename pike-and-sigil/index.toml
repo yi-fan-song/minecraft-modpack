@@ -1,8 +1,40 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "0ab03ea8d42dc91979d8ea3d6cfaf7378b1c79b3f9c01576d8c51258e0847f78"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/angel_wing.json"
+hash = "e463e7f082e2fc8bab9e97e7574dca72dcd27a6e301f64effc99ed67df0182e9"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/black_hole.json"
+hash = "dfeab2dfc544dedcd710c2fd7ea8c075124ded260e9090eaf12fd7059774ce88"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/chain_lightning.json"
+hash = "15a8da510a494ff553a5eae1d8cb10e4b59f87cc1524091d04e5ffe3676d41cb"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/fireball.json"
+hash = "9e9d3ebe5c1ff2293969ba42065efcba22cb34050c6e6a6a387ddddbce428f77"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/recall.json"
+hash = "e463e7f082e2fc8bab9e97e7574dca72dcd27a6e301f64effc99ed67df0182e9"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/starfall.json"
+hash = "829c16c634fa431ffa14dfa675af90e8b2c335d0c6547c9ad21718d51b35e5f3"
+
+[[files]]
+file = "config/playerrevive.json"
+hash = "945576f714d7dde33bc22b9e8ac72da9e6eaea2f6ee6dcdf601c025e3272abeb"
+
+[[files]]
 file = "kubejs/server_scripts/low_fantasy_balance.js"
-hash = "fa4ff01b6e181cda42440a277e419375e6c6c4d3b451ad9ef649e1be1fd717f9"
+hash = "0046336cf0f591d474ac7206f3269d85c72f034822d1342224f02a2d90780d98"
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
